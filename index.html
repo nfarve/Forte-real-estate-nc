@@ -19,13 +19,13 @@
       --bg: #f6f8fa;             /* page background */
       --bg-soft: #f8fafc;        /* section background */
       --card: #ffffff;           /* card background */
-      --ink: #0b2a3a;            /* primary text (dark slate) */
-      --muted-ink: #526873;     /* secondary text */
-      --primary: #0b63b8;       /* professional blue */
-      --primary-600: #084f90;   /* darker blue */
-      --accent: #2b8fe9;        /* lighter accent blue */
-      --line: #e6eef6;          /* subtle borders */
-      --focus: #bfe0ff;         /* focus ring */
+      --ink: #142a1d;            /* primary text (dark slate) */
+      --muted-ink: #5f6f63;     /* secondary text */
+      --primary: #2f6b40;       /* professional blue */
+      --primary-600: #1f4d2c;   /* darker blue */
+      --accent: #57a367;        /* lighter accent blue */
+      --line: #e3ede4;          /* subtle borders */
+      --focus: #cdeacf;         /* focus ring */
       --card-shadow: 0 8px 24px rgba(20,40,60,0.06);
     }
 
@@ -56,13 +56,13 @@
     .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; letter-spacing: 0.2px; color: var(--ink); }
     .brand-mark {
       width: 40px; height: 40px; border-radius: 8px; background: linear-gradient(135deg, var(--primary), var(--primary-600));
-      display: grid; place-items: center; box-shadow: 0 8px 20px rgba(11,38,70,0.08);
+      display: grid; place-items: center; box-shadow: 0 8px 20px rgba(15,35,22,0.08);
       color: white;
     }
     .brand-mark svg { width: 20px; height: 20px; opacity: .98; stroke: rgba(255,255,255,0.96); }
   .nav ul { display: flex; list-style: none; gap: 18px; padding: 0; margin: 0; }
   .nav a { color: var(--ink); opacity: .9; padding: 8px 10px; border-radius: 8px; }
-  .nav a:hover { background: rgba(11,99,184,0.06); opacity: 1; }
+  .nav a:hover { background: rgba(47,107,64,0.06); opacity: 1; }
 
     /* Hero */
   .hero { padding: 88px 0 72px; position: relative; overflow: hidden; }
@@ -72,12 +72,12 @@
   .lead { color: var(--muted-ink); font-size: clamp(1rem, 1.7vw, 1.125rem); max-width: 62ch; }
     .cta-row { display: flex; gap: 14px; margin-top: 26px; flex-wrap: wrap; }
   .btn { display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; border-radius: 12px; font-weight: 600; border: 1px solid transparent; cursor: pointer; }
-  .btn-primary { background: linear-gradient(180deg, var(--primary), var(--primary-600)); color: #fff; border: none; box-shadow: 0 8px 20px rgba(11,63,145,0.12); }
-  .btn-ghost { background: transparent; color: var(--primary); border: 1px solid rgba(11,99,184,0.12); }
+  .btn-primary { background: linear-gradient(180deg, var(--primary), var(--primary-600)); color: #fff; border: none; box-shadow: 0 8px 20px rgba(31,77,44,0.12); }
+  .btn-ghost { background: transparent; color: var(--primary); border: 1px solid rgba(47,107,64,0.12); }
 
-  .hero-card { background: linear-gradient(180deg, #fbfdff, #ffffff); border: 1px solid var(--line); border-radius: 16px; padding: 22px; box-shadow: var(--card-shadow); }
+  .hero-card { background: linear-gradient(180deg, #fbfdfa, #ffffff); border: 1px solid var(--line); border-radius: 16px; padding: 22px; box-shadow: var(--card-shadow); }
   .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 8px; }
-  .stat { background: #fbfdff; border: 1px solid #eef6ff; border-radius: 12px; padding: 16px; text-align: center; }
+  .stat { background: #fbfdfa; border: 1px solid #e9f5ec; border-radius: 12px; padding: 16px; text-align: center; }
   .stat .n { font-size: 1.1rem; font-weight: 800; color: var(--primary); }
   .stat .k { color: var(--muted-ink); font-size: .9rem; }
 
@@ -114,15 +114,15 @@
     }
     form { display: grid; gap: 12px; }
     label { font-weight: 600; font-size: .95rem; }
-  input, textarea, select { width: 100%; padding: 12px 12px; border-radius: 10px; border: 1px solid #ddeaf8; background: #fff; color: var(--ink); }
-  input:focus, textarea:focus { outline: 3px solid rgba(11,99,184,0.12); border-color: rgba(11,99,184,0.12); }
+  input, textarea, select { width: 100%; padding: 12px 12px; border-radius: 10px; border: 1px solid #d9ecdd; background: #fff; color: var(--ink); }
+  input:focus, textarea:focus { outline: 3px solid rgba(47,107,64,0.12); border-color: rgba(47,107,64,0.12); }
     .two-col { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; }
 
     /* Footer */
   footer { padding: 28px 0; color: var(--muted-ink); border-top: 1px solid var(--line); background: transparent; }
   .foot { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
   .social { display: flex; gap: 12px; }
-  .social a { width: 36px; height: 36px; border-radius: 8px; border: 1px solid #e6eef6; display: grid; place-items: center; background: #fff; color: var(--primary); }
+  .social a { width: 36px; height: 36px; border-radius: 8px; border: 1px solid #e3ede4; display: grid; place-items: center; background: #fff; color: var(--primary); }
 
     /* Utilities */
     .muted { color: var(--muted-ink); }
@@ -151,14 +151,7 @@
   <nav class="nav">
     <div class="container nav-wrap">
       <div class="brand">
-        <div class="brand-mark" aria-hidden="true">
-          <!-- Simple monogram mark -->
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-            <path d="M4 18V6l8-3 8 3v12l-8 3-8-3Z"/>
-            <path d="M12 4v16M7.5 9.5h9"/>
-          </svg>
-        </div>
-        <span>Forte Real Estate NC</span>
+        <img src="assets/images/forte-logo-nav.png" alt="Forte Real Estate NC" style="height:44px; width:auto; display:block;">
       </div>
       <ul>
         <li><a href="#about">About</a></li>
@@ -177,6 +170,10 @@
     <div class="container hero-grid">
       <div>
         <div class="eyebrow">North Carolina Property Management</div>
+        <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:10px;">
+          <span class="pill" style="display:inline-block;">In Partnership with</span>
+          <img src="assets/images/hpw-rentals.png" alt="HPW Rentals" style="height:26px; width:auto;">
+        </div>
         <h1>Property Management You Can Trust</h1>
         <p class="lead">We specialize in full-service management for <strong>single-family</strong> and <strong>multi-family</strong> homes, plus <strong>short</strong> and <strong>medium-term</strong> rentals. Consistent returns, cared-for properties, and great resident experiences.</p>
         <div class="cta-row">
@@ -300,8 +297,15 @@
 
           <div class="grid" style="grid-template-columns:1fr 1fr; gap:12px; margin-top:12px">
 
+            <!-- Previous Long-Term Management pricing; restore by swapping back in for the stat below
             <div class="stat">
               <div class="n">$90 + 4%</div>
+              <div class="k">Long-Term Management</div>
+            </div>
+            -->
+
+            <div class="stat">
+              <div class="n">8%</div>
               <div class="k">Long-Term Management</div>
             </div>
 
@@ -441,6 +445,7 @@
       <div>
         <strong>Forte Real Estate NC</strong>
         <div class="muted">Property Management • North Carolina</div>
+        <div class="muted" style="display:flex; align-items:center; gap:6px;">In Partnership with <img src="assets/images/hpw-rentals.png" alt="HPW Rentals" style="height:15px; width:auto; vertical-align:middle;"></div>
       </div>
       <div class="social">
         <a href="mailto:forterealestatenc@gmail.com" aria-label="Email">
