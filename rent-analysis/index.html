@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Free Rent Analysis — Wake County | Forte Real Estate NC</title>
+  <meta name="description" content="A free rent analysis for your Wake County rental — long-term, furnished, and short-term numbers, run by a person who has actually looked at your property. No obligation." />
+  <meta name="theme-color" content="#2f4f4f" />
+  <link rel="canonical" href="https://forterealestatenc.com/rent-analysis/" />
+
+  <meta property="og:title" content="Take the number. Decide later. | Forte Real Estate NC" />
+  <meta property="og:description" content="A free rent analysis for your Wake County rental — long-term, furnished, and short-term numbers, run by a person. No pitch attached." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://forterealestatenc.com/rent-analysis/" />
+
+  <style>
+    :root{
+      --bg:#f6f8fa; --bg-soft:#f8fafc; --card:#ffffff; --ink:#142a1d; --muted-ink:#5f6f63;
+      --primary:#2f6b40; --primary-600:#1f4d2c; --accent:#57a367; --line:#e3ede4;
+      --card-shadow:0 8px 24px rgba(20,40,60,0.06);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Inter,"Noto Sans","Helvetica Neue",Arial;color:var(--ink);background:var(--bg);letter-spacing:.1px;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+    img{max-width:100%;display:block}
+    a{color:var(--primary);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    .container{width:min(1120px,92vw);margin:0 auto}
+    section{padding:64px 0}
+
+    /* Nav */
+    .nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(6px);background:linear-gradient(180deg,rgba(255,255,255,.98),rgba(255,255,255,.96));border-bottom:1px solid var(--line);box-shadow:0 4px 18px rgba(20,40,60,.04)}
+    .nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--ink)}
+    .nav ul{display:flex;list-style:none;gap:14px;padding:0;margin:0;align-items:center}
+    .nav a{color:var(--ink);opacity:.9;padding:8px 10px;border-radius:8px}
+    .nav a:hover{background:rgba(47,107,64,.06);opacity:1}
+    .nav a[aria-current="page"]{background:rgba(47,107,64,.09);color:var(--primary);font-weight:600}
+
+    /* Hero */
+    .hero{padding:72px 0 56px}
+    .hero-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+    .eyebrow{color:var(--primary);font-weight:600;text-transform:uppercase;letter-spacing:1px;font-size:.85rem}
+    h1{font-size:clamp(1.9rem,4vw,3.1rem);line-height:1.1;margin:10px 0 18px;color:var(--ink)}
+    .lead{color:var(--muted-ink);font-size:clamp(1rem,1.7vw,1.125rem);max-width:62ch}
+    .reassure{margin-top:18px;font-style:italic;color:var(--muted-ink);font-size:1rem;border-left:3px solid rgba(47,107,64,.25);padding-left:14px;max-width:58ch}
+    .cta-row{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap;align-items:center}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:12px;font-weight:600;border:1px solid transparent;cursor:pointer;font-size:1rem}
+    .btn-primary{background:linear-gradient(180deg,var(--primary),var(--primary-600));color:#fff;border:none;box-shadow:0 8px 20px rgba(31,77,44,.12)}
+    .btn-primary:hover{text-decoration:none}
+    .btn-ghost{background:transparent;color:var(--primary);border:1px solid rgba(47,107,64,.18)}
+    .btn-ghost:hover{text-decoration:none;background:rgba(47,107,64,.05)}
+    .hero-card{background:linear-gradient(180deg,#fbfdfa,#fff);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--card-shadow)}
+    .pill{display:inline-block;font-size:.8rem;color:#fff;background:var(--primary);padding:6px 10px;border-radius:999px;font-weight:700}
+    .hero-card h2{font-size:1.05rem;margin:14px 0 12px}
+
+    .list{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+    .li{display:grid;grid-template-columns:20px 1fr;gap:10px;align-items:start;color:var(--muted-ink)}
+    .li svg{color:var(--accent);margin-top:3px}
+
+    /* Sections */
+    .section-head{margin-bottom:24px}
+    .section-head h2{margin:0;font-size:clamp(1.4rem,2.6vw,2rem)}
+    .kicker{color:var(--muted-ink);max-width:65ch;margin:10px 0 0}
+    .prose{color:var(--muted-ink);max-width:62ch;font-size:1.05rem;line-height:1.65}
+
+    /* Sample report */
+    .sample{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .doc{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--card-shadow);overflow:hidden}
+    .doc-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:18px 22px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fbfdfa,#fff)}
+    .doc-head .who{font-weight:700;font-size:1rem}
+    .doc-head .meta{color:var(--muted-ink);font-size:.9rem}
+    .badge{display:inline-block;font-size:.72rem;letter-spacing:.8px;text-transform:uppercase;font-weight:800;color:var(--primary);background:rgba(47,107,64,.09);border:1px solid rgba(47,107,64,.18);padding:5px 10px;border-radius:999px}
+    .strategies{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+    .strategy{padding:22px;border-right:1px solid var(--line);display:flex;flex-direction:column}
+    .strategy:last-child{border-right:none}
+    .strategy h3{margin:0;font-size:1rem}
+    .strategy .sub{color:var(--muted-ink);font-size:.85rem;margin:4px 0 14px}
+    .net{font-size:1.65rem;font-weight:800;color:var(--primary);line-height:1.1}
+    .net-k{color:var(--muted-ink);font-size:.82rem;text-transform:uppercase;letter-spacing:.6px;margin-top:4px}
+    .lines{margin:16px 0 0;padding:14px 0 0;border-top:1px dashed var(--line);display:flex;flex-direction:column;gap:8px;flex:1}
+    .line{display:flex;justify-content:space-between;gap:12px;font-size:.92rem;color:var(--muted-ink)}
+    /* margin-top:auto pins the total to the bottom of each column so the three
+       "Net to you" rows line up across strategies, whatever the line count */
+    .line.total{color:var(--ink);font-weight:700;border-top:1px solid var(--line);padding-top:8px;margin-top:auto}
+    .line .v{white-space:nowrap;font-variant-numeric:tabular-nums}
+    .assume{margin:14px 0 0;font-size:.85rem;color:var(--muted-ink);line-height:1.5}
+    .verdict{padding:22px;border-top:1px solid var(--line);background:#fbfdfa}
+    .verdict h3{margin:0 0 8px;font-size:.82rem;text-transform:uppercase;letter-spacing:.8px;color:var(--primary)}
+    .verdict p{margin:0;color:var(--ink);font-size:1.02rem;line-height:1.6;max-width:78ch}
+    .disclaimer{margin:16px 0 0;font-size:.85rem;color:var(--muted-ink);max-width:78ch;line-height:1.55}
+
+    /* Form */
+    .analysis{background:linear-gradient(180deg,var(--bg-soft),var(--bg));border-top:1px solid var(--line)}
+    form{display:grid;gap:14px;max-width:760px}
+    fieldset{border:1px solid var(--line);border-radius:12px;padding:20px;margin:0;background:var(--card);display:grid;gap:14px;box-shadow:var(--card-shadow)}
+    legend{font-weight:700;padding:0 8px;color:var(--primary);font-size:.95rem;text-transform:uppercase;letter-spacing:.6px}
+    label{font-weight:600;font-size:.95rem;display:block;margin-bottom:6px}
+    input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #d9ecdd;background:#fff;color:var(--ink);font-family:inherit;font-size:1rem}
+    input:focus,select:focus{outline:3px solid rgba(47,107,64,.12);border-color:rgba(47,107,64,.12)}
+    .two-col{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+    .form-note{color:var(--muted-ink);font-size:.92rem;margin:0}
+
+    /* Bookmark band */
+    .keep{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .keep-card{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--primary);border-radius:12px;padding:28px;box-shadow:var(--card-shadow);max-width:820px;margin:0 auto}
+    .keep-card p{color:var(--muted-ink);font-size:1.05rem;margin:0;line-height:1.6}
+
+    /* Quiet link */
+    .quiet{padding:40px 0;text-align:center}
+    .quiet p{color:var(--muted-ink);margin:0}
+
+    /* Footer */
+    footer{padding:28px 0;color:var(--muted-ink);border-top:1px solid var(--line)}
+    .foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .social{display:flex;gap:12px}
+    .social a{width:36px;height:36px;border-radius:8px;border:1px solid #e3ede4;display:grid;place-items:center;background:#fff;color:var(--primary)}
+
+    .muted{color:var(--muted-ink)}
+    .hidden{display:none !important}
+
+    @media (min-width:901px){
+      /* equalise the footnote block so the pinned totals share one baseline */
+      .assume{min-height:4.6em}
+    }
+
+    @media (max-width:900px){
+      .hero-grid{grid-template-columns:1fr}
+      .two-col{grid-template-columns:1fr}
+      .strategies{grid-template-columns:1fr}
+      .line.total{margin-top:2px}
+      .strategy{border-right:none;border-bottom:1px solid var(--line)}
+      .strategy:last-child{border-bottom:none}
+      .nav ul{gap:4px;flex-wrap:wrap;justify-content:flex-end}
+    }
+  </style>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8W09NQ3S9R"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-8W09NQ3S9R');
+  </script>
+</head>
+<body>
+
+  <!-- Nav -->
+  <nav class="nav">
+    <div class="container nav-wrap">
+      <div class="brand">
+        <a href="/index.html"><img src="/assets/images/forte-logo-nav.png" alt="Forte Real Estate NC" style="height:44px; width:auto; display:block;"></a>
+      </div>
+      <ul>
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/index.html#services">Services</a></li>
+        <li><a href="/index.html#owners">Owners</a></li>
+        <li><a href="/blog.html">Blog</a></li>
+        <li><a href="/rent-analysis/" aria-current="page">Rent Analysis</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Free Rent Analysis — Wake County</div>
+        <h1>Take the number. Decide later.</h1>
+        <p class="lead">A free rent analysis for your Wake County rental — long-term, furnished, and short-term numbers, run by a person who&rsquo;s actually looked at your property. No pitch attached.</p>
+        <p class="reassure">Free. No obligation. You don&rsquo;t have to hire us — you just get the number.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#request">Get My Rent Numbers</a>
+          <a class="btn btn-ghost" href="#sample">See a sample report</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="What you get">
+        <span class="pill">Within 2 business days</span>
+        <h2>What you get</h2>
+        <ul class="list">
+          <li class="li">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6 9 17l-5-5" stroke-width="2"/></svg>
+            <span>What it rents for long-term, based on comparable leases nearby</span>
+          </li>
+          <li class="li">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6 9 17l-5-5" stroke-width="2"/></svg>
+            <span>What it could bring furnished or mid-term</span>
+          </li>
+          <li class="li">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6 9 17l-5-5" stroke-width="2"/></svg>
+            <span>What it could bring short-term, if that&rsquo;s ever on the table</span>
+          </li>
+          <li class="li">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6 9 17l-5-5" stroke-width="2"/></svg>
+            <span>One line telling you what actually stands out, if anything does</span>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </header>
+
+  <!-- How it works -->
+  <section id="how">
+    <div class="container">
+      <div class="section-head">
+        <h2>How it works</h2>
+      </div>
+      <p class="prose">You send the address. We pull comps and work the numbers by hand — no algorithm guessing at a house it&rsquo;s never seen. You&rsquo;ll hear back within two business days, from a person, not a form response.</p>
+    </div>
+  </section>
+
+  <!-- Sample report -->
+  <section id="sample" class="sample">
+    <div class="container">
+      <div class="section-head">
+        <h2>What the report actually looks like</h2>
+        <p class="kicker">Same house, priced three ways — after the costs that are different for each one. Gross rent is the easy number; what you keep is the one worth comparing.</p>
+      </div>
+
+      <div class="doc">
+        <div class="doc-head">
+          <div>
+            <div class="who">Sample Analysis &mdash; 3BR / 2BA, 1,450 sq ft</div>
+            <div class="meta">North Raleigh, 27615 &middot; prepared by hand, not by algorithm</div>
+          </div>
+          <span class="badge">Illustrative example</span>
+        </div>
+
+        <div class="strategies">
+
+          <article class="strategy">
+            <h3>12-Month Lease</h3>
+            <p class="sub">Unfurnished, standard annual tenancy</p>
+            <div class="net">$XX,XXX</div>
+            <div class="net-k">Estimated net, year 1</div>
+            <div class="lines">
+              <div class="line"><span>Market rent</span><span class="v">$X,XXX / mo</span></div>
+              <div class="line"><span>Expected occupancy</span><span class="v">XX months</span></div>
+              <div class="line"><span>Gross annual</span><span class="v">$XX,XXX</span></div>
+              <div class="line"><span>Management (8%)</span><span class="v">&minus;$X,XXX</span></div>
+              <div class="line"><span>Turnover &amp; make-ready</span><span class="v">&minus;$XXX</span></div>
+              <div class="line total"><span>Net to you</span><span class="v">$XX,XXX</span></div>
+            </div>
+            <p class="assume">No furnishing cost. Tenant pays utilities. Lowest effort, most predictable.</p>
+          </article>
+
+          <article class="strategy">
+            <h3>Furnished Finder / Mid-Term</h3>
+            <p class="sub">Travel nurses &amp; relocations, 13-week stays</p>
+            <div class="net">$XX,XXX</div>
+            <div class="net-k">Estimated net, year 1</div>
+            <div class="lines">
+              <div class="line"><span>Furnished monthly rate</span><span class="v">$X,XXX / mo</span></div>
+              <div class="line"><span>Expected occupancy</span><span class="v">XX months</span></div>
+              <div class="line"><span>Gross annual</span><span class="v">$XX,XXX</span></div>
+              <div class="line"><span>Utilities &amp; internet</span><span class="v">&minus;$X,XXX</span></div>
+              <div class="line"><span>Management (15%)</span><span class="v">&minus;$X,XXX</span></div>
+              <div class="line"><span>Furnishing (yr 1 share)</span><span class="v">&minus;$X,XXX</span></div>
+              <div class="line total"><span>Net to you</span><span class="v">$XX,XXX</span></div>
+            </div>
+            <p class="assume">Furnishing is a one-time cost, so year 2 onward nets meaningfully more. Gaps between assignments are real and priced in.</p>
+          </article>
+
+          <article class="strategy">
+            <h3>Airbnb / Short-Term</h3>
+            <p class="sub">Nightly stays, whole property</p>
+            <div class="net">$XX,XXX</div>
+            <div class="net-k">Estimated net, year 1</div>
+            <div class="lines">
+              <div class="line"><span>Average nightly rate</span><span class="v">$XXX</span></div>
+              <div class="line"><span>Expected occupancy</span><span class="v">XX%</span></div>
+              <div class="line"><span>Gross annual</span><span class="v">$XX,XXX</span></div>
+              <div class="line"><span>Utilities &amp; supplies</span><span class="v">&minus;$X,XXX</span></div>
+              <div class="line"><span>Management (20%)</span><span class="v">&minus;$X,XXX</span></div>
+              <div class="line"><span>Furnishing (yr 1 share)</span><span class="v">&minus;$X,XXX</span></div>
+              <div class="line"><span>Permit &amp; insurance</span><span class="v">&minus;$XXX</span></div>
+              <div class="line total"><span>Net to you</span><span class="v">$XX,XXX</span></div>
+            </div>
+            <p class="assume">Cleaning fees are passed through to guests. Zoning, permitting, and HOA rules can rule this out entirely &mdash; we check before we quote it.</p>
+          </article>
+
+        </div>
+
+        <div class="verdict">
+          <h3>What stands out</h3>
+          <p>One line, in plain English, about what we&rsquo;d actually do with this house and why &mdash; including when the answer is &ldquo;leave it on a 12-month lease and don&rsquo;t overthink it.&rdquo;</p>
+        </div>
+      </div>
+
+      <p class="disclaimer">Example only. The figures above are placeholders to show the format &mdash; your analysis uses real comparable leases and listings for your address, your bedroom count, and your neighborhood.</p>
+    </div>
+  </section>
+
+  <!-- Form -->
+  <section id="request" class="analysis">
+    <div class="container">
+      <div class="section-head">
+        <h2>Get my rent numbers</h2>
+        <p class="kicker">Six questions. That&rsquo;s the whole ask.</p>
+      </div>
+
+      <!-- Using formsubmit.co so submissions go straight to email without a backend -->
+      <form id="rentAnalysisForm" action="https://formsubmit.co/2acc3430b7f2a32fef804ddc48adef9f" method="POST">
+        <!-- FormSubmit options -->
+        <input type="hidden" name="_subject" value="New Rent Analysis Request — Forte Real Estate NC" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_template" value="box" />
+        <input type="hidden" name="_next" value="https://forterealestatenc.com/rent-analysis-thanks.html" />
+        <!-- Populated from ?src= so mailer and QR leads are distinguishable in the inbox -->
+        <input type="hidden" id="source" name="source" value="direct" />
+
+        <fieldset>
+          <legend>Your property</legend>
+
+          <div>
+            <label for="property_address">Property address</label>
+            <input id="property_address" name="property_address" type="text" placeholder="123 Main St, Raleigh, NC 27604" autocomplete="street-address" required />
+          </div>
+
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required />
+          </div>
+
+          <div class="two-col">
+            <div>
+              <label for="beds">Bedrooms</label>
+              <select id="beds" name="beds">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3" selected>3</option>
+                <option value="4">4</option>
+                <option value="5+">5+</option>
+              </select>
+            </div>
+            <div>
+              <label for="baths">Bathrooms</label>
+              <select id="baths" name="baths">
+                <option value="1">1</option>
+                <option value="1.5">1.5</option>
+                <option value="2" selected>2</option>
+                <option value="2.5">2.5</option>
+                <option value="3">3</option>
+                <option value="3.5+">3.5+</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="two-col">
+            <div>
+              <label for="occupancy">Occupied or vacant</label>
+              <select id="occupancy" name="occupancy">
+                <option value="Occupied — tenant in place">Occupied — tenant in place</option>
+                <option value="Occupied — I live there">Occupied — I live there</option>
+                <option value="Vacant">Vacant</option>
+                <option value="Vacant soon">Vacant soon</option>
+              </select>
+            </div>
+            <div>
+              <label for="furnished">Furnished, or could be</label>
+              <select id="furnished" name="furnished">
+                <option value="Furnished now">Furnished now</option>
+                <option value="Could be furnished">Could be furnished</option>
+                <option value="Unfurnished only">Unfurnished only</option>
+                <option value="Not sure">Not sure</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="timeline">Timeline</label>
+            <select id="timeline" name="timeline">
+              <option value="Just curious">Just curious</option>
+              <option value="Thinking about it">Thinking about it</option>
+              <option value="Deciding soon">Deciding soon</option>
+            </select>
+          </div>
+        </fieldset>
+
+        <!-- Honeypot -->
+        <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" />
+
+        <div>
+          <button class="btn btn-primary" type="submit">Get My Rent Numbers</button>
+        </div>
+        <p class="form-note">We&rsquo;ll only use your email to send the analysis and follow up once. No list, no drip campaign.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Keep this page -->
+  <section class="keep">
+    <div class="container">
+      <div class="keep-card">
+        <p>Keep this page bookmarked. If the water heater goes at 11pm and you&rsquo;re the one who has to deal with it, you&rsquo;ll already have a number and a name that answers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quiet link out -->
+  <section class="quiet">
+    <div class="container">
+      <p>Curious what full management actually costs? <a href="/index.html#owners">See how it works &rarr;</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container foot">
+      <div>
+        <strong>Forte Real Estate NC</strong>
+        <div class="muted">Property Management • North Carolina</div>
+        <div class="muted" style="display:flex; align-items:center; gap:6px;">In Partnership with <img src="/assets/images/hpw-rentals.png" alt="HPW Rentals" style="height:15px; width:auto; vertical-align:middle;"></div>
+        <div class="muted">Niaja Farve | NC Real Estate Broker License #367251 | Operating under HPW Rentals</div>
+        <div class="muted" style="margin-top:6px"><a href="/agent-referral.html">For Agents — Refer a Client</a></div>
+      </div>
+      <div class="social">
+        <a href="mailto:contact@forterealestatenc.com" aria-label="Email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16v12H4z"/><path d="m22 7-10 6L2 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Carry ?src= (letter, qr, etc.) into the submission so mailer leads are attributable
+    (function () {
+      const src = new URLSearchParams(window.location.search).get('src');
+      if (src) document.getElementById('source').value = src.slice(0, 60);
+    })();
+
+    document.getElementById('rentAnalysisForm').addEventListener('submit', () => {
+      gtag('event', 'generate_lead', {
+        form_name: 'rent_analysis',
+        source: document.getElementById('source').value
+      });
+    });
+
+    // Smooth-scroll in-page links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const el = document.querySelector(a.getAttribute('href'));
+        if (el) { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+      });
+    });
+  </script>
+</body>
+</html>
