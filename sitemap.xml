@@ -1,54 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Generated: 2026-03-20 -->
-
   <url>
     <loc>https://forterealestatenc.com/</loc>
-    <lastmod>2026-03-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.00</priority>
+    <lastmod>2026-12-17</lastmod>
   </url>
-
   <url>
     <loc>https://forterealestatenc.com/blog.html</loc>
-    <lastmod>2026-03-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
+    <lastmod>2026-12-17</lastmod>
   </url>
-
-  <url>
-    <loc>https://forterealestatenc.com/thank-you.html</loc>
-    <lastmod>2026-03-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.20</priority>
-  </url>
-
-  <url>
-    <loc>https://forterealestatenc.com/blogs/blog-reduce-vacancy.html</loc>
-    <lastmod>2026-03-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.60</priority>
-  </url>
-
-  <url>
-    <loc>https://forterealestatenc.com/blogs/blog-signs-you-need-a-property-manager.html</loc>
-    <lastmod>2026-03-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.60</priority>
-  </url>
-
   <url>
     <loc>https://forterealestatenc.com/agent-referral.html</loc>
-    <lastmod>2026-08-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.70</priority>
+    <lastmod>2026-12-17</lastmod>
   </url>
-
   <url>
     <loc>https://forterealestatenc.com/rent-analysis/</loc>
-    <lastmod>2026-09-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
+    <lastmod>2026-12-17</lastmod>
   </url>
-
+  <url>
+    <loc>https://forterealestatenc.com/blogs/blog-chose-property-manager.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://forterealestatenc.com/blogs/blog-furnished-rentals.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://forterealestatenc.com/blogs/blog-keep-tenants-happy.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://forterealestatenc.com/blogs/blog-nursing-rental.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://forterealestatenc.com/blogs/blog-reduce-vacancy.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://forterealestatenc.com/blogs/blog-self-managing-vs.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://forterealestatenc.com/blogs/blog-signs-you-need-a-property-manager.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
 </urlset>
